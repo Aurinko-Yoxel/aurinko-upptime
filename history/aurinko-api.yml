@@ -1,7 +1,7 @@
 url: https://api.aurinko.io/v1/health/check
 status: up
 code: 200
-responseTime: 185
-lastUpdated: 2026-12-28T02:38:49.657Z
+responseTime: 250
+lastUpdated: 2026-12-29T04:33:10.027Z
 startTime: 2026-04-12T14:58:17.005Z
 generator: Upptime <https://github.com/upptime/upptime>
